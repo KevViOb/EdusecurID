@@ -1,0 +1,41 @@
+{
+  "name": "edusecurid",
+  "version": "1.0.0",
+  "description": "EduSecurID: emisión de títulos académicos con criptografía (proyecto final de Criptografía)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prueba": "vitest run pruebas/unitarias",
+    "prueba:integracion": "vitest run pruebas/integracion",
+    "prueba:sql": "bash scripts/probar-sql-local.sh",
+    "recursos:pdf": "python3 -I scripts/generar_recursos_pdf.py && node scripts/generar-recursos-pdf.mjs",
+    "modelos:rostro": "node scripts/copiar-modelos-rostro.mjs",
+    "sembrar": "node --env-file=.env scripts/sembrar-demo.mjs"
+  },
+  "author": "Kevin Villalobos y Malory Fallas",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "@vladmandic/face-api": "^1.7.15",
+    "meyda": "^5.6.3",
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright": "^1.66.0",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
