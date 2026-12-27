@@ -14,6 +14,8 @@ Cada título lleva un código QR. Cualquier persona puede abrirlo y comprobar, s
 
 **Autor:** Kevin Villalobos ([@KevViOb](https://github.com/KevViOb)) · **Coautora:** Malory Fallas ([@mafallas](https://github.com/mafallas))
 
+**Uso de IA:** desarrollo asistido por IA (Claude Code), con requisitos, decisiones de diseño y validación a cargo del equipo.
+
 ![Pantalla de inicio de EduSecurID](docs/readme/portada.png)
 
 ## El recorrido en imágenes
